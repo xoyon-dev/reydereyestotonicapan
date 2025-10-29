@@ -9,6 +9,7 @@ summary: "Join us for a joyful celebration of Christ's resurrection with special
 tags: ["easter", "celebration", "special service"]
 registrationRequired: false
 draft: false
+locale: "en"
 ---
 
 ## Celebrate the Resurrection!

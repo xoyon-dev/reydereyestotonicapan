@@ -10,6 +10,7 @@ tags: ["youth", "retreat", "winter"]
 registrationRequired: true
 registrationLink: "https://example.com/winter-retreat-2025"
 draft: false
+locale: "en"
 ---
 
 ## About the Retreat

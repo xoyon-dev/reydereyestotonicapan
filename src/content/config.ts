@@ -28,6 +28,7 @@ const eventsCollection = defineCollection({
     registrationLink: z.string().url().optional(),
     registrationRequired: z.boolean().default(false),
     draft: z.boolean().default(false),
+    locale: z.string().default("en"),
   }),
 });
 

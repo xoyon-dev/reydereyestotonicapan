@@ -10,6 +10,7 @@ tags: ["outreach", "service", "community"]
 registrationRequired: true
 registrationLink: "https://example.com/outreach-day-2025"
 draft: false
+locale: "en"
 ---
 
 ## Serving Our Community Together

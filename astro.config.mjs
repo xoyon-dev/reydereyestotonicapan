@@ -10,6 +10,16 @@ export default defineConfig({
     tailwind(),
     sitemap(),
   ],
+  i18n: {
+    locales: ["es", "en"],
+    defaultLocale: "en",
+    routing: {
+        prefixDefaultLocale: false
+    },
+    fallback: {
+        es: "en"
+    }
+  },
   markdown: {
     shikiConfig: {
       theme: 'github-light',

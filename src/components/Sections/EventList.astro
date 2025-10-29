@@ -7,17 +7,20 @@ import { formatDate } from "../../utils/dateUtils";
 export interface Props {
   count?: number;
   showViewAll?: boolean;
+  locale?: string;
 }
 
-const { count = 3, showViewAll = true } = Astro.props;
+const { count = 3, showViewAll = true, locale = "en" } = Astro.props;
 
 // Get events sorted by date (newest first)
 const allEvents = await getCollection("events", ({ data }) => {
   return import.meta.env.PROD ? !data.draft : true;
 });
 
+const localizedEvents = allEvents.filter(e => (e.data.locale || "en") === locale);
+
 // Sort by date (upcoming first)
-const events = allEvents
+const events = localizedEvents
   .sort((a, b) => new Date(a.data.date).getTime() - new Date(b.data.date).getTime())
   .filter(event => new Date(event.data.date) >= new Date()) // Only future events
   .slice(0, count);
